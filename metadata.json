@@ -1,0 +1,7 @@
+{
+  "name": "Swipe Snake",
+  "description": "A classic snake game with touch swipe and camera hand tracking controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
